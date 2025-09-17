@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title></title>
+    <meta name="description" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+  </head>
+  <body>
+    <h1>Contact Me</h1>
+    <hr>
+    <h3>Quick links</h3>
+    <p><a href="index.html">Index</a> | <a href="info.html">Info</a></p>    
+    <hr>
+    <p>Have a question, suggestion, or security tip? Fill out the form below and I’ll get back to you as soon as possible.</p>
+    <form>
+      <label for="name">Name: </label>   
+      <input type="text" id="name" placeholder="Your name" required></input><br><br>
+      <label for="email">Email: </label>   
+      <input type="text" id="email" placeholder="Your email" required></input/><br><br>
+      <label for="subject">Subject: </label>   
+      <input type="text" id="subject" placeholder="Type the subject" required></input/><br><br>
+      <label for="area_of_interest">Area of interest: </label>
+       <select id="area_of_interest" name="area_of_interest" required>
+         <option value="">-- Please choose an option --</option>
+         <option value="ethical-hacking">Ethical Hacking</option>
+         <option value="network-security">Network Security</option>
+         <option value="digital-forensics">Digital Forensics</option>
+         <option value="web-security">Web Application Security</option>
+         <option value="cryptography">Cryptography</option>
+         <option value="security-tools">Security Tools</option>
+         <option value="learning-resources">Learning Resources</option>
+         <option value="vulnerability-report">Vulnerability Reporting</option>
+         <option value="other">Other</option>
+       </select><br><br>
+      <label for="message">Message:</label><br>  
+      <textarea id="message" name="message" rows="8" cols="40" placeholder="Type your message"></textarea><br><br>
+      <label for="gdpr"></label>
+      <input type="checkbox" id="gdpr" required> I have read and accept the Privacy Policy.</input><br><br>
+      <button type="submit">Send</button>
+    </form> 
+  </body>
+</html>
